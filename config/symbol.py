@@ -1,0 +1,6 @@
+from config.segment import INDEX, STOCK
+
+SYMBOLS = ["^NSEI" , "RELIANCE.NS"]
+RUN_ON_SEGMENT = [INDEX]
+
+START_DATE_OF_DATA = "2020-01-01"  #"YYYY-MM-DD"
