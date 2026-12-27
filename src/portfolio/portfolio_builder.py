@@ -1,6 +1,4 @@
-
 import math
-
 
 class PortfolioBuilder:
 
@@ -72,3 +70,5 @@ class PortfolioBuilder:
             "remaining_capital": remaining_capital,
             "stocks": portfolio
         }
+
+
